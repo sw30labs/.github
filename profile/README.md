@@ -6,7 +6,7 @@
 
 We explore agentic security, local and distributed AI, resilient systems, and unusual computing architectures through small, inspectable experiments.
 
-> **Build a chapel, not a cathedral—and no preaching.**
+> **Build a chapel, not a cathedral.**
 >
 > **We optimize for the rate at which ideas become evidence.**
 >
