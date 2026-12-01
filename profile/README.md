@@ -31,6 +31,7 @@ We explore agentic security, local and distributed AI, resilient systems, and un
 | [TSLIT-DSPy DGX](https://github.com/sw30labs/tslit-dspy-dgx) | Controlled model-integrity probes | Experimental evidence; negative findings and withdrawn work documented |
 | [Wiki vs RAG](https://github.com/sw30labs/wiki-vs-rag) | Retrieval quality, token and latency tradeoffs | Recorded four-arm study on one corpus |
 
+[**Ideas Inbox →**](https://github.com/sw30labs/roadmap)
 [**Research Atlas and evidence dossiers →**](https://github.com/sw30labs/.github/tree/main/research)
 
 ## Explore the research landscape
