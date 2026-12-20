@@ -1,7 +1,3 @@
-<p align="right">
-  <img src="https://raw.githubusercontent.com/sw30labs/.github/main/docs/assets/aineko.svg" alt="Aineko" title="Aineko" height="48">
-</p>
-
 # SW30 Labs
 
 Independent applied research in agentic security, local AI and resilient systems. Small experiments, inspectable evidence.
