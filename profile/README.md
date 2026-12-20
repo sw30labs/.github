@@ -35,7 +35,7 @@ Independent applied research in agentic security, local AI and resilient systems
 
 ## Completed Research (Archived)
 
-- [tslit](https://github.com/sw30labs/tslit): Time-Shift LLM Integrity Tester, proof of concept.
+- tslit *(private, archived)*: Time-Shift LLM Integrity Tester, proof of concept.
 - [tslit-dspy-ar](https://github.com/sw30labs/tslit-dspy-ar): DSPy-powered threat detection for open-weight LLMs (backdoors, affiliation bias, temporal logic bombs).
 
 ---
@@ -44,7 +44,7 @@ Independent applied research in agentic security, local AI and resilient systems
 
 - **Author:** [AI Agents in Cybersecurity](https://a.co/d/07Fndacy) — [companion code](https://github.com/ai-agents-cybersecurity/complete).
 - **Named key contributor:** [The Human-Agent Orchestrator](https://www.amazon.com/dp/B0GX31SFJJ) and [Agentic Artificial Intelligence](https://www.amazon.com/dp/B0F1DS36YC).
-- [Published articles](https://github.com/sw30labs/articles-published) · [Agentic Intelligence newsletter](https://www.linkedin.com/newsletters/agentic-intelligence-7293015480007557121/) · [The FS Intelligence Hub](https://www.linkedin.com/newsletters/the-fs-intelligence-hub-7262168411365908481/).
+- [Agentic Intelligence newsletter](https://www.linkedin.com/newsletters/agentic-intelligence-7293015480007557121/) · [The FS Intelligence Hub](https://www.linkedin.com/newsletters/the-fs-intelligence-hub-7262168411365908481/).
 
 *Built by [Nic Cravino](https://github.com/ai-agents-cybersecurity) · AI/ML Engineering · Cybersecurity · Enterprise Automation*
 
