@@ -8,7 +8,7 @@ Independent applied research in agentic security, local AI and resilient systems
 
 ## Local AI, Inference & Media
 
-- [spark-serve](https://github.com/sw30labs/spark-serve): Mac CLI + SwiftUI app to switch catalogued local models on an NVIDIA DGX Spark cluster.
+- spark-serve *(private)*: Mac CLI + SwiftUI app to switch catalogued local models on an NVIDIA DGX Spark cluster.
 - [videocortex-spark](https://github.com/sw30labs/videocortex-spark): TRIBE v2 encoding pipeline on DGX Spark; video in, cortical activation maps out.
 - youtube-scribe-app *(private)*: native macOS SwiftUI app for local MLX transcription of YouTube videos, playlists and local files.
 - book-buddy-2026 *(private)*: multi-pass fiction editor for long-form manuscripts, powered by local LLMs.
