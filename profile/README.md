@@ -6,14 +6,6 @@
 
 Independent applied research in agentic security, local AI and resilient systems. Small experiments, inspectable evidence.
 
-## Local AI, Inference & Media
-
-- spark-serve *(private)*: Mac CLI + SwiftUI app to switch catalogued local models on an NVIDIA DGX Spark cluster.
-- [videocortex-spark](https://github.com/sw30labs/videocortex-spark): TRIBE v2 encoding pipeline on DGX Spark; video in, cortical activation maps out.
-- youtube-scribe-app *(private)*: native macOS SwiftUI app for local MLX transcription of YouTube videos, playlists and local files.
-- book-buddy-2026 *(private)*: multi-pass fiction editor for long-form manuscripts, powered by local LLMs.
-- face-research-lab *(private)*: local workbench for consented face-swap research, with verified model artifacts and reproducible experiment records.
-
 ## Agentic Systems & Research
 
 - [singularity-atlas](https://github.com/sw30labs/singularity-atlas): local situational-awareness dashboard for the AI build-out: globe, eight vectors, Singularity Index, daily brief.
@@ -32,6 +24,14 @@ Independent applied research in agentic security, local AI and resilient systems
 - [genai-regulatory-intel](https://github.com/sw30labs/genai-regulatory-intel): RegIntel, on-device regulatory intelligence for GenAI and agentic AI governance across financial jurisdictions.
 - [pentest-regulatory-intel](https://github.com/sw30labs/pentest-regulatory-intel): AI-powered penetration-testing regulatory intelligence across 20+ financial-services jurisdictions.
 - [agentic-ai-pentesting](https://github.com/sw30labs/agentic-ai-pentesting): book companion on agentic AI for Layer 7 penetration testing, autonomous and co-pilot approaches.
+
+## Local AI, Inference & Media
+
+- spark-serve *(private)*: Mac CLI + SwiftUI app to switch catalogued local models on an NVIDIA DGX Spark cluster.
+- [videocortex-spark](https://github.com/sw30labs/videocortex-spark): TRIBE v2 encoding pipeline on DGX Spark; video in, cortical activation maps out.
+- youtube-scribe-app *(private)*: native macOS SwiftUI app for local MLX transcription of YouTube videos, playlists and local files.
+- book-buddy-2026 *(private)*: multi-pass fiction editor for long-form manuscripts, powered by local LLMs.
+- face-research-lab *(private)*: local workbench for consented face-swap research, with verified model artifacts and reproducible experiment records.
 
 ## Completed Research (Archived)
 
