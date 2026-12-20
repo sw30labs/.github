@@ -2,6 +2,8 @@
 
 Independent applied research in agentic security, local AI and resilient systems. Small experiments, inspectable evidence.
 
+![Software 1.0 to 4.0 Evolution](https://raw.githubusercontent.com/sw30labs/.github/main/docs/assets/sw30evolution.png)
+
 ## Agentic Systems & Research
 
 - [singularity-atlas](https://github.com/sw30labs/singularity-atlas): local situational-awareness dashboard for the AI build-out: globe, eight vectors, Singularity Index, daily brief.
