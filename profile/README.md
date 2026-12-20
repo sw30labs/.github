@@ -36,7 +36,7 @@ Independent applied research in agentic security, local AI and resilient systems
 ## Completed Research (Archived)
 
 - tslit *(private, archived)*: Time-Shift LLM Integrity Tester, proof of concept.
-- [tslit-dspy-ar](https://github.com/sw30labs/tslit-dspy-ar): DSPy-powered threat detection for open-weight LLMs (backdoors, affiliation bias, temporal logic bombs).
+- tslit-dspy-ar *(private, archived)*: DSPy-powered threat detection for open-weight LLMs (backdoors, affiliation bias, temporal logic bombs).
 
 ---
 
