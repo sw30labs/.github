@@ -2,71 +2,41 @@
   <img src="https://raw.githubusercontent.com/sw30labs/.github/main/docs/assets/aineko.svg" alt="Aineko" title="Aineko" height="48">
 </p>
 
-# Independent Applied Research
+# SW30 Labs
 
-We explore agentic security, local and distributed AI, resilient systems, and unusual computing architectures through small, inspectable experiments.
+Independent applied research in agentic security, local AI and resilient systems. Small experiments, inspectable evidence.
 
-> **Build a chapel, not a cathedral.**
->
-> **We optimize for the rate at which ideas become evidence.**
->
-> **Failure is a result.**
+## Local AI, Inference & Media
 
-## Research programs
+- [spark-serve](https://github.com/sw30labs/spark-serve): Mac CLI + SwiftUI app to switch catalogued local models on an NVIDIA DGX Spark cluster.
+- [videocortex-spark](https://github.com/sw30labs/videocortex-spark): TRIBE v2 encoding pipeline on DGX Spark; video in, cortical activation maps out.
+- youtube-scribe-app *(private)*: native macOS SwiftUI app for local MLX transcription of YouTube videos, playlists and local files.
+- book-buddy-2026 *(private)*: multi-pass fiction editor for long-form manuscripts, powered by local LLMs.
+- face-research-lab *(private)*: local workbench for consented face-swap research, with verified model artifacts and reproducible experiment records.
 
-| Program | Question |
-|---|---|
-| **Agentic Security & Trust** | How can autonomous systems remain observable, bounded and attack-resistant? |
-| **AI & Computing Systems** | How can intelligence become cheaper, local and distributed? |
-| **Resilient & Space Systems** | How can computation survive faults, energy scarcity and extreme duration? |
-| **Frontier Experiments** | Which unusual ideas deserve the smallest decisive test? |
+## Agentic Systems & Research
 
-## Start with the evidence
+- [singularity-atlas](https://github.com/sw30labs/singularity-atlas): local situational-awareness dashboard for the AI build-out: globe, eight vectors, Singularity Index, daily brief.
+- [atlas-workbench](https://github.com/sw30labs/atlas-workbench): local-first workbench that turns public research into structured, testable operational-risk scenarios.
+- [loopscope](https://github.com/sw30labs/loopscope): local live dashboard for LangGraph graphs and Ralph loops.
+- [PorterForcesAI](https://github.com/sw30labs/PorterForcesAI): local, evidence-led Porter Five Forces board decision toolkit.
+- signal-room *(private)*: incident-response training world; configure an exercise, walk into the SOC, work the incident.
+- twinops *(private)*: personal digital twin; knowledge graph from LinkedIn, articles and GitHub, exposed via CLI + MCP.
 
-| Project | Research focus | Current status |
-|---|---|---|
-| [Loopscope](https://github.com/sw30labs/loopscope) | Observability for agent workflows | **Flagship**; daily personal use reported by the owner |
-| [Nightshift](https://github.com/sw30labs/nightshift) | Bounded overnight portfolio work with reviewable branches | **Research Engine flagship**; net human time savings under evaluation |
-| [OSCAL Skills Guardrails](https://github.com/sw30labs/oscal-skills-guardrails) | Static + semantic admission and integrity checks for agent skills | Reference implementation; hardening questions remain |
-| [TSLIT-DSPy DGX](https://github.com/sw30labs/tslit-dspy-dgx) | Controlled model-integrity probes | Experimental evidence; negative findings and withdrawn work documented |
-| [Wiki vs RAG](https://github.com/sw30labs/wiki-vs-rag) | Retrieval quality, token and latency tradeoffs | Recorded four-arm study on one corpus |
+## AI Security, Compliance & Governance
 
-### [**Ideas Inbox →**](https://github.com/sw30labs/roadmap/blob/main/README.md)
-### [**Research Atlas and evidence dossiers →**](https://github.com/sw30labs/.github/tree/main/research)
+- [oscal-cac-playgd](https://github.com/sw30labs/oscal-cac-playgd): CLI that treats OSCAL as compliance-as-code: explain files, suggest remediation, review diffs with an LLM.
+- [oscal-skills-guardrails](https://github.com/sw30labs/oscal-skills-guardrails): OSCAL-governed admission for Agent Skills: static scan + local LLM rubric judge, digest integrity, audit trail.
+- [oscal-agent-guardrails](https://github.com/sw30labs/oscal-agent-guardrails): OSCAL controls as runtime policy guardrails for LangGraph agents.
+- [skillspector-trial](https://github.com/sw30labs/skillspector-trial): offline command deck that grades Agent Skills A–F for security and quality, with an optional local-model review.
+- [genai-regulatory-intel](https://github.com/sw30labs/genai-regulatory-intel): RegIntel, on-device regulatory intelligence for GenAI and agentic AI governance across financial jurisdictions.
+- [pentest-regulatory-intel](https://github.com/sw30labs/pentest-regulatory-intel): AI-powered penetration-testing regulatory intelligence across 20+ financial-services jurisdictions.
+- [agentic-ai-pentesting](https://github.com/sw30labs/agentic-ai-pentesting): book companion on agentic AI for Layer 7 penetration testing, autonomous and co-pilot approaches.
 
-## Explore the research landscape
+## Completed Research (Archived)
 
-[![SW30 research landscape: animated preview (slow orbit)](https://raw.githubusercontent.com/sw30labs/.github/main/research/landscape-orbit.gif)](https://sw30labs.github.io/.github/)
-
-*Animated preview (slow orbit). [Full interactive version →](https://sw30labs.github.io/.github/)*
-
-Explore the broader portfolio, including Singularity Atlas, VideoCortex, design studies and the RPC-H16 frontier experiment. Height means maturity, not importance; each project links to evidence and its next milestone. Physical optics and space qualification remain unproven.
-
-## Portfolio priorities
-
-[**Explore Porter Five Forces and weekly effort →**](https://sw30labs.github.io/.github/porter.html)
-
-Ten source-grounded assessments, a holistic portfolio review, and an adjustable planning example. Current focus: Loopscope, Nightshift and Skills Guardrails, with bounded Atlas maintenance and a small frontier allocation. Ratings are analyst judgments, not measured market scores.
-
-[Full assessments and method](https://github.com/sw30labs/.github/tree/main/research/porter)
-
-## About SW30 Labs
-
-How humans and agents work together — cadence, decisions, and the local stack.
-
-| Page | What it covers |
-| --- | --- |
-| [**About / How we work →**](https://sw30labs.github.io/.github/about.html) | Research loop, weekly cadence, human judgment vs agent momentum |
-| [**My tech stack →**](https://sw30labs.github.io/.github/about.html#stack) | Machines, models, languages, memory, observe/assess, deliver/decide |
-
-## The research engine
-
-The **SW30 Research Engine** is a cross-cutting layer: local models, deterministic tools, simulations and recorded experiments, with selective frontier-model review. It supports all four programs.
-
-**Hypothesis → experiment → evidence → finding → kill / modify / reproduce / promote.**
-
-[Research method and template](https://github.com/sw30labs/.github/tree/main/research/template) · [Full repository catalog and wiki](https://github.com/sw30labs/.github/wiki) · [Published writing](https://github.com/sw30labs/articles-published)
-
+- [tslit](https://github.com/sw30labs/tslit): Time-Shift LLM Integrity Tester, proof of concept.
+- [tslit-dspy-ar](https://github.com/sw30labs/tslit-dspy-ar): DSPy-powered threat detection for open-weight LLMs (backdoors, affiliation bias, temporal logic bombs).
 
 ---
 
@@ -76,8 +46,6 @@ The **SW30 Research Engine** is a cross-cutting layer: local models, determinist
 - **Named key contributor:** [The Human-Agent Orchestrator](https://www.amazon.com/dp/B0GX31SFJJ) and [Agentic Artificial Intelligence](https://www.amazon.com/dp/B0F1DS36YC).
 - [Published articles](https://github.com/sw30labs/articles-published) · [Agentic Intelligence newsletter](https://www.linkedin.com/newsletters/agentic-intelligence-7293015480007557121/) · [The FS Intelligence Hub](https://www.linkedin.com/newsletters/the-fs-intelligence-hub-7262168411365908481/).
 
----
-
 *Built by [Nic Cravino](https://github.com/ai-agents-cybersecurity) · AI/ML Engineering · Cybersecurity · Enterprise Automation*
 
-*Profile reviewed: 2026-09-06. Evidence dates and limitations are recorded in the linked dossiers.*
+*Updated: 2026-12-20*
