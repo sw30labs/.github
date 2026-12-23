@@ -9,6 +9,7 @@ Independent applied research in agentic security, local AI and resilient systems
 - [singularity-atlas](https://github.com/sw30labs/singularity-atlas): local situational-awareness dashboard for the AI build-out: globe, eight vectors, Singularity Index, daily brief.
 - [atlas-workbench](https://github.com/sw30labs/atlas-workbench): local-first workbench that turns public research into structured, testable operational-risk scenarios.
 - [loopscope](https://github.com/sw30labs/loopscope): local live dashboard for LangGraph graphs and Ralph loops.
+- [blueshift](https://github.com/sw30labs/blueshift): SOC process simulator with LangGraph and deepagents agents, YAML scenarios and playbooks, FIELD NOTES KB, MITRE ATT&CK v20, and a Neo4j coverage graph.
 - [PorterForcesAI](https://github.com/sw30labs/PorterForcesAI): local, evidence-led Porter Five Forces board decision toolkit.
 - signal-room *(private)*: incident-response training world; configure an exercise, walk into the SOC, work the incident.
 - twinops *(private)*: personal digital twin; knowledge graph from LinkedIn, articles and GitHub, exposed via CLI + MCP.
