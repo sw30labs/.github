@@ -13,6 +13,7 @@ Independent applied research in agentic security, local AI and resilient systems
 - [PorterForcesAI](https://github.com/sw30labs/PorterForcesAI): local, evidence-led Porter Five Forces board decision toolkit.
 - signal-room *(private)*: incident-response training world; configure an exercise, walk into the SOC, work the incident.
 - twinops *(private)*: personal digital twin; knowledge graph from LinkedIn, articles and GitHub, exposed via CLI + MCP.
+- profile-repo *(private)*: agent skill that turns a repository into one illustrated, self-contained HTML profile (workflow, stack, authentication, DFD, ERD).
 
 ## AI Security, Compliance & Governance
 
