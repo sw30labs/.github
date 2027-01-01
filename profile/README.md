@@ -10,10 +10,11 @@ Independent applied research in agentic security, local AI and resilient systems
 - [atlas-workbench](https://github.com/sw30labs/atlas-workbench): local-first workbench that turns public research into structured, testable operational-risk scenarios.
 - [loopscope](https://github.com/sw30labs/loopscope): local live dashboard for LangGraph graphs and Ralph loops.
 - [blueshift](https://github.com/sw30labs/blueshift): SOC process simulator with LangGraph and deepagents agents, YAML scenarios and playbooks, FIELD NOTES KB, MITRE ATT&CK v20, and a Neo4j coverage graph.
+- [langfuse-blueshift-local](https://github.com/sw30labs/langfuse-blueshift-local): self-hosted Langfuse on Mac Studio for testing observability with the Blueshift SOC simulator (LangGraph + deepagents).
 - [PorterForcesAI](https://github.com/sw30labs/PorterForcesAI): local, evidence-led Porter Five Forces board decision toolkit.
 - signal-room *(private)*: incident-response training world; configure an exercise, walk into the SOC, work the incident.
 - twinops *(private)*: personal digital twin; knowledge graph from LinkedIn, articles and GitHub, exposed via CLI + MCP.
-- profile-repo *(private)*: agent skill that turns a repository into one illustrated, self-contained HTML profile (workflow, stack, authentication, DFD, ERD).
+- [profile-repo](https://github.com/sw30labs/profile-repo): agent skill that turns a repository into one illustrated, self-contained HTML profile (workflow, stack, authentication, DFD, ERD); crimson re-skin in v1.2.0.
 
 ## AI Security, Compliance & Governance
 
@@ -48,4 +49,4 @@ Independent applied research in agentic security, local AI and resilient systems
 
 *Built by [Nic Cravino](https://github.com/ai-agents-cybersecurity) · AI/ML Engineering · Cybersecurity · Enterprise Automation*
 
-*Updated: 2026-12-20*
+*Updated: 2027-01-01*
